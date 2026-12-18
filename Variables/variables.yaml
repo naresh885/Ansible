@@ -2,19 +2,19 @@
 - name: variables
   hosts: localhost
   vars: # variables Declaration
-    Course: "Devops"
-    Trainer: "naresh"
-    Duration: "120hrs"
+    Course:"Devops"
+    Trainer:"naresh"
+    Duration:"120hrs"
   Tasks:
     - name: # Task level Variables
       vars:
-        course: "Terraform"
+        Course: "Terraform"
       ansible.builtin.debug:
       msg: "Iam learning {{course}} with {{Trainer}} for{{Duration}}"
 
     - name: # print the information
       ansible.builtin.debug:
       msg: "Iam learning {{course}}"
-      
+
 
     
