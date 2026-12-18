@@ -5,16 +5,16 @@
     Course:"Devops"
     Trainer:"naresh"
     Duration:"120hrs"
-  Tasks:
+  tasks:
     - name: # Task level Variables
       vars:
         Course: "Terraform"
       ansible.builtin.debug:
-      msg: "Iam learning {{course}} with {{Trainer}} for{{Duration}}"
+      msg: "Iam learning {{Course}} with {{Trainer}} for{{Duration}}"
 
     - name: # print the information
       ansible.builtin.debug:
-      msg: "Iam learning {{course}}"
+      msg: "Iam learning {{Course}}"
 
 
     
