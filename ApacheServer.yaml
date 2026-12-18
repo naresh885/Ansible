@@ -4,7 +4,7 @@
    tasks:
      - name: Installing Apache httpd
        ansible.builtin.apt:
-         name: apache 2
+         name: apache2
          state: present
          update_cache: yes
      
