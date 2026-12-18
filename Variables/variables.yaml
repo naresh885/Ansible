@@ -1,9 +1,9 @@
 ---
 - name: variables
-  hosts: localhost
-  vars: # variables Declaration
-    Course:"Devops"
-    Trainer:"naresh"
+  host: localhost
+  vars: #variables Declaration
+    Course: "Devops"
+    Trainer: "naresh"
     Duration:"120hrs"
   tasks:
     - name: # Task level Variables
