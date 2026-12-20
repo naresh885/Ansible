@@ -1,0 +1,8 @@
+---
+- name: ping host
+  hosts: localhost
+  tasks:
+    - name: pinging the server
+      ansibble.builtin.ping:
+      ansible.builtin.debug:
+        msg: "pinging the host"
