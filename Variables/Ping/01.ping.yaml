@@ -1,5 +1,5 @@
 - name: ping the server
-  hosts:localhost
+  hosts: localhost
   tasks:
     - name: pinging the localhost
       ansible.builtin.ping:
