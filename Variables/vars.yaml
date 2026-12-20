@@ -11,7 +11,7 @@
       ansible.builtin.debug:
        msg: "my name is {{name}} and my age is {{age}} learning  {{course}}"
     
-  - name: craeting task-level variables
+    - name: craeting task-level variables
       vars:
         name: "nareshyadav"
       ansible.builtin.debug:
