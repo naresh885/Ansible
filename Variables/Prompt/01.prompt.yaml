@@ -1,0 +1,13 @@
+- name: Variables from the prompt information
+  hosts: localhost
+  vars_prompt:
+    - name:USERNAME
+      prompt: "please Enter your username"
+      Private:false
+    - name: PASSWORD
+      prompt: "pls enter your password"
+      Private: true
+  tasks:
+    - name: print the information
+      ansible.buitin.debug:
+        msg: "Hii, username is {{USERNAME}} and password is {{PASSWORD}}"
