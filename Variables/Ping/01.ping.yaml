@@ -1,7 +1,7 @@
----
-- name: ping host
-  hosts: web
+--
+- name: Ping host
+  hosts: localhost
+
   tasks:
-    - name: pinging the server
+    - name: Pinging the server
       ansible.builtin.ping:
-      
