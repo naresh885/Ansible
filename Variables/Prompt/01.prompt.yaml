@@ -9,5 +9,5 @@
       Private: true
   tasks:
     - name: print the information
-      ansible.buitin.debug:
+      ansible.builtin.debug:
         msg: "Hii, username is {{USERNAME}} and password is {{PASSWORD}}"
