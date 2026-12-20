@@ -3,6 +3,6 @@
   hosts: localhost
   tasks:
     - name: pinging the server
-      ansibble.builtin.ping:
+      ansible.builtin.ping:
       ansible.builtin.debug:
         msg: "pinging the host"
