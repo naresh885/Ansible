@@ -1,7 +1,7 @@
 - name: Variables from the prompt information
   hosts: localhost
   vars_prompt:
-    - name:USERNAME
+    - name: USERNAME
       prompt: "please Enter your username"
       Private:false
     - name: PASSWORD
