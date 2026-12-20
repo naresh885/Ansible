@@ -1,6 +1,7 @@
 ---
 -  name: creating variables
    hosts: localhost
+   become: yes
    vars:
       name: "naresh"
       age: 28
