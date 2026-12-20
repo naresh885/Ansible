@@ -1,0 +1,16 @@
+---
+-  name: creating variables
+   hosts: localhost
+   vars:
+      name: "naresh"
+      age: 28
+      course: "Devops"
+    ansible.builtin.debug:
+        msg: "my name is {{name}} and my age is {{age}}} learning  {{course}}"
+    
+  tasks:
+    - name: craeting task variables
+      vars:
+        name: "nareshyadav"
+      ansible.builtin.debug:
+        msg: "my name is {{name}}"  
