@@ -3,9 +3,9 @@
    hosts: localhost
    become: yes
    vars:
-      name: "naresh"
-      age: 28
-      course: "Devops"
+      name:"naresh"
+      age:28
+      course:"Devops"
   tasks:
     - name: Creating play-level variables
       ansible.builtin.debug:
@@ -13,6 +13,6 @@
     
     - name: craeting task-level variables
       vars:
-        name: "nareshyadav"
+        name:"nareshyadav"
       ansible.builtin.debug:
         msg: "my name is {{name}}"  
