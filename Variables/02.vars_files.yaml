@@ -1,0 +1,11 @@
+---
+-  name: variables from files
+   hosts: localhost
+   vars_files:
+      -vars.yaml
+   tasks:
+     - name: print the information
+       ansible.builtin.debug:
+         msg: "Hi, we are learning {{course}} with {{Trainer}} for {{Duration}}"
+         
+           
