@@ -6,6 +6,6 @@
    tasks:
      - name: print the information
        ansible.builtin.debug:
-         msg: "Hi, we are learning {{Course}} with {{Trainer}} for {{Duration}}"
+         msg: "Hi, we are learning {{course}} with {{Trainer}} for {{Duration}}"
          
            

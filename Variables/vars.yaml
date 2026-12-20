@@ -2,6 +2,6 @@
 - name: Variables
   hosts: localhost
   vars:
-    Course: "Devops"
+    course: "Devops"
     Trainer: "naresh"
     Duration: "120hrs"
