@@ -2,10 +2,10 @@
   hosts: localhost
   vars_prompt:
     - name: USERNAME
-      prompt: please enter your username
+      prompt: "please enter your username"
       Private: false
     - name: PASSWORD
-      prompt: please enter your password
+      prompt: "please enter your password"
       Private: true
   tasks:
     - name: print the information
