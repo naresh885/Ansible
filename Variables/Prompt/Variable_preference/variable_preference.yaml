@@ -9,7 +9,9 @@
       prompt: pls enter your username
       private: false
   tasks:
-    Wishes: "Morning from task variables"
-    ansible.builtin.debug:
-      msg: "Hello Godd {{wishes}}"
+    - name: task level variables
+      vars:
+        Wishes: "Morning from task variables"
+      ansible.builtin.debug:
+        msg: "Hello Godd {{wishes}}"
   
