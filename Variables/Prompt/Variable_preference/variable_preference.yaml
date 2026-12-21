@@ -1,0 +1,14 @@
+- name: variable from preferences
+  hosts: localhost
+  vars:
+    Wishes: "Wishes from Goodmorning"
+  vars_files:
+    - vars.yaml
+  vars_prompt:
+    - name: USERNAME
+      prompt: pls enter your username
+      private: false
+  tasks:
+    Wishes: "Morning from task variables"
+    ansible.builtin.debug:
+      msg: "Hello Godd {{wishes}}"
